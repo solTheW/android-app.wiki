@@ -1,8 +1,8 @@
 Welcome to the android-app wiki!
 Skład grupy:
--Daniel Machaj
--Łukasz Wickowski
--Patryk Włodarski
+-Daniel Machaj-Kuriasz
+-Łukasz Wickowski-wicekv
+-Patryk Włodarski-solTheW
 Technologie i języki programowania: kotlin
 Temat projektu: aplikacja mobilna 
 
