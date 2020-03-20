@@ -5,3 +5,4 @@ Skład grupy:
 -Patryk Włodarski
 Technologie i języki programowania: kotlin
 Temat projektu: aplikacja mobilna 
+
