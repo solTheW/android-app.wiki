@@ -1,0 +1,14 @@
+Welcome to the android-app wiki!
+
+Technologies and programming languages: Full Native Java (Android)
+
+Project theme: mobile application for planning a trip
+
+
+The main goal of the application is to provide a tool that will allow the user to organize their travel in detail. The application connects several phones by creating one, common, virtual room. In one of the rooms users can exchange text messages or voice messages. The application is equipped with navigation, which allows you to determine the route of the trip and to propose parking points. If necessary, you will be able to share your itinerary with other users outside your virtual room. You can check which stops have been planned by your guide through the list function by going to the menu. The list is fully customizable, which means that your guide can determine when you will be at your destination and at what times you will visit specific places.
+
+ 
+Group composition:
+-Daniel Machaj-Kuriasz
+-Łukasz Wickowski-wicekv
+-Patryk Włodarski-solTheW
